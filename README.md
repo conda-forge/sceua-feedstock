@@ -3,22 +3,22 @@ About sceua-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/sceua-feedstock/blob/main/LICENSE.txt)
 
-Home: https://sceua.readthedocs.io/en/latest/
+Home: https://github.com/cheginit/sceua
 
 Package license: MIT
 
-Summary: Parameter calibration using Shuffle Complex Evolution algorithm.
+Summary: Shuffled Complex Evolution (SCE-UA) optimizer in Rust with a Python API, for model calibration.
 
-Development: https://github.com/cheginit/sceua/
+Development: https://github.com/cheginit/sceua
 
-Documentation: https://sceua.readthedocs.io/en/latest/
+Documentation: https://cheginit.github.io/sceua/
 
 Current build status
 ====================
 
 
 <table><tr>
-    <td>All platforms:</td>
+    <td>GitHub Actions</td>
     <td>
       <a href="https://github.com/conda-forge/sceua-feedstock/actions/workflows/conda-build.yml">
         <img src="https://github.com/conda-forge/sceua-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
